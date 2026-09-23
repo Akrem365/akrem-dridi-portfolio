@@ -166,6 +166,8 @@ const fr: Dictionary = {
     text: "Un poste, un projet ou une question sur mon travail ? L’e-mail est le moyen le plus rapide de me joindre. Je réponds en général sous un jour ouvré.",
     copy: "Copier l’adresse",
     copied: "Copiée",
+    gmail: "Gmail",
+    mailApp: "App mail",
   },
   footer: {
     legal: "Mentions légales & confidentialité",

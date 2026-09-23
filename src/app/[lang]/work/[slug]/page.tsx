@@ -124,7 +124,7 @@ export default async function CaseStudyPage({ params }: PageProps<"/[lang]/work/
         <div>
           <p className="text-lg font-semibold tracking-tight">{dict.caseStudy.cta}</p>
           <div className="mt-4">
-            <EmailButton label={dict.hero.emailCta} className={btnPrimary} />
+            <EmailButton label={dict.hero.emailCta} labels={dict.contact} className={btnPrimary} />
           </div>
         </div>
         <Link href={`/${lang}/work/${nextSlug}`} className="group max-w-xs text-sm sm:text-right">

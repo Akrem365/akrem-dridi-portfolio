@@ -181,6 +181,8 @@ const en = {
     text: "Have a role, a project or a question about my work? Email is the fastest way to reach me. I usually reply within one business day.",
     copy: "Copy address",
     copied: "Copied",
+    gmail: "Gmail",
+    mailApp: "Mail app",
   },
   footer: {
     legal: "Legal notice & privacy",

@@ -54,7 +54,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             </ul>
 
             <div className="mt-8 flex flex-wrap items-center gap-3">
-              <EmailButton label={dict.hero.emailCta} className={btnPrimary} />
+              <EmailButton label={dict.hero.emailCta} labels={dict.contact} className={btnPrimary} />
               <a href={cvFile[lang]} download className={btnSecondary}>
                 <DownloadIcon />
                 {dict.hero.cvCta}
@@ -233,7 +233,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
         <div className="flex flex-col gap-6">
           <EmailCopy copyLabel={dict.contact.copy} copiedLabel={dict.contact.copied} />
           <div className="flex flex-wrap items-center gap-3">
-            <EmailButton label={dict.hero.emailCta} className={btnPrimary} />
+            <EmailButton label={dict.hero.emailCta} labels={dict.contact} className={btnPrimary} />
             <a href={cvFile[lang]} download className={btnSecondary}>
               <DownloadIcon />
               {dict.hero.cvCta}
