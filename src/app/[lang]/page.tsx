@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getDictionary } from "@/content";
@@ -7,7 +6,7 @@ import { cvFile, hasLocale, links } from "@/lib/site";
 import { EmailButton, EmailCopy } from "@/components/EmailActions";
 import { ArrowRightIcon, DownloadIcon, GitHubIcon, LinkedInIcon } from "@/components/icons";
 import { Section, Tags, btnIcon, btnPrimary, btnSecondary } from "@/components/ui";
-import photo from "../../../public/akrem.webp";
+import HeroPhoto from "@/components/HeroPhoto";
 
 export default async function Home({ params }: PageProps<"/[lang]">) {
   const { lang } = await params;
@@ -18,19 +17,29 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
     <>
       {/* Hero */}
       <section className="mx-auto max-w-5xl px-4 pb-16 pt-12 sm:px-6 sm:pb-20 sm:pt-20">
-        <div className="flex flex-col-reverse gap-10 md:flex-row md:items-center md:justify-between">
-          <div className="max-w-2xl">
-            <p className="inline-flex items-center gap-2 rounded-full border border-line bg-surface px-3 py-1 text-sm text-muted">
-              <span className="relative flex h-2 w-2" aria-hidden="true">
-                <span className="absolute inline-flex h-full w-full rounded-full bg-good opacity-40 motion-safe:animate-ping" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-good" />
-              </span>
-              {dict.hero.availability}
-            </p>
-            <h1 className="mt-6">
-              <span className="block text-4xl font-semibold tracking-tight sm:text-5xl">Akrem Dridi</span>
-              <span className="mt-2 block text-xl font-medium text-accent sm:text-2xl">{dict.hero.role}</span>
-            </h1>
+        {/* One grid, two arrangements: avatar beside the name on mobile, portrait column on desktop. */}
+        <div className="grid grid-cols-[80px_minmax(0,1fr)] gap-x-4 [grid-template-areas:'pill_pill'_'photo_name'_'rest_rest'] md:grid-cols-[minmax(0,1fr)_300px] md:gap-x-16 md:[grid-template-areas:'pill_photo'_'name_photo'_'rest_photo']">
+          <p className="inline-flex items-center gap-2 justify-self-start rounded-full border border-line bg-surface px-3 py-1 text-sm text-muted [grid-area:pill]">
+            <span className="relative flex h-2 w-2 shrink-0" aria-hidden="true">
+              <span className="absolute inline-flex h-full w-full rounded-full bg-good opacity-40 motion-safe:animate-ping" />
+              <span className="relative inline-flex h-2 w-2 rounded-full bg-good" />
+            </span>
+            {dict.hero.availability}
+          </p>
+
+          <HeroPhoto
+            alt={dict.hero.photoAlt}
+            className="mt-6 self-center [grid-area:photo] md:mt-0"
+          />
+
+          <h1 className="mt-6 self-center [grid-area:name]">
+            <span className="block text-3xl font-semibold tracking-tight sm:text-5xl">Akrem Dridi</span>
+            <span className="mt-1 block text-lg font-medium leading-snug text-accent sm:mt-2 sm:text-2xl">
+              {dict.hero.role}
+            </span>
+          </h1>
+
+          <div className="max-w-2xl [grid-area:rest]">
             <p className="mt-5 text-lg leading-relaxed text-muted">{dict.hero.value}</p>
 
             <ul className="mt-6 flex flex-col gap-2 text-sm sm:flex-row sm:flex-wrap sm:gap-x-5">
@@ -59,14 +68,6 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             </div>
             <p className="mt-6 text-sm text-muted">{dict.hero.location}</p>
           </div>
-
-          <Image
-            src={photo}
-            alt={dict.hero.photoAlt}
-            priority
-            sizes="(min-width: 768px) 240px, 160px"
-            className="h-40 w-40 shrink-0 rounded-3xl border border-line object-cover shadow-sm md:h-60 md:w-60"
-          />
         </div>
       </section>
 
