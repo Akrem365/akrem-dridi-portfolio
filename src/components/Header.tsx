@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Dictionary } from "@/content/en";
-import { cvFile, type Locale } from "@/lib/site";
+import { cvFile, locales, type Locale } from "@/lib/site";
 import LangSwitch from "./LangSwitch";
 
 export default function Header({ lang, dict }: { lang: Locale; dict: Dictionary }) {
@@ -42,7 +42,8 @@ export default function Header({ lang, dict }: { lang: Locale; dict: Dictionary 
           >
             {dict.nav.cv}
           </a>
-          <LangSwitch lang={lang} label={dict.nav.languageLabel} />
+          {/* Hidden while only one language is published. */}
+          {locales.length > 1 && <LangSwitch lang={lang} label={dict.nav.languageLabel} />}
         </div>
       </div>
     </header>

@@ -1,6 +1,9 @@
-export const locales = ["en", "fr"] as const;
+// French only for now. The English copy is kept in src/content/en.ts: to bring
+// English back, add "en" here, restore its entries below and in the metadata
+// alternates, and drop the /en redirect in src/proxy.ts.
+export const locales = ["fr"] as const;
 export type Locale = (typeof locales)[number];
-export const defaultLocale: Locale = "en";
+export const defaultLocale: Locale = "fr";
 
 export const hasLocale = (value: string): value is Locale =>
   (locales as readonly string[]).includes(value);
@@ -27,7 +30,6 @@ export const links = {
 export const emailParts = { user: "akremdridi613", domain: "gmail.com" };
 
 export const cvFile: Record<Locale, string> = {
-  en: "/cv/CV-Akrem-Dridi-FR.pdf", // only the French CV is published
   fr: "/cv/CV-Akrem-Dridi-FR.pdf",
 };
 

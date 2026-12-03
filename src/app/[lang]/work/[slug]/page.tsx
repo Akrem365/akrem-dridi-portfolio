@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/work/[slug
     description: p.summary,
     alternates: {
       canonical: `/${lang}/work/${slug}`,
-      languages: { en: `/en/work/${slug}`, fr: `/fr/work/${slug}`, "x-default": `/en/work/${slug}` },
+      languages: { fr: `/fr/work/${slug}`, "x-default": `/fr/work/${slug}` },
     },
     openGraph: { title: p.title, description: p.summary, url: `/${lang}/work/${slug}` },
   };

@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
     authors: [{ name: person.name }],
     alternates: {
       canonical: `/${lang}`,
-      languages: { en: "/en", fr: "/fr", "x-default": "/en" },
+      languages: { fr: "/fr", "x-default": "/fr" },
     },
     openGraph: {
       type: "profile",
@@ -44,7 +44,6 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
       title: dict.meta.title,
       description: dict.meta.description,
       locale: lang === "fr" ? "fr_FR" : "en_US",
-      alternateLocale: lang === "fr" ? "en_US" : "fr_FR",
       url: `/${lang}`,
     },
     twitter: { card: "summary_large_image" },

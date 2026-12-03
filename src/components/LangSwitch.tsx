@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { locales, type Locale } from "@/lib/site";
 
-const labels: Record<Locale, { short: string; full: string }> = {
+const labels: Record<string, { short: string; full: string }> = {
   en: { short: "EN", full: "English" },
   fr: { short: "FR", full: "Français" },
 };
