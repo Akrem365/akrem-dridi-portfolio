@@ -27,7 +27,7 @@ export const links = {
 export const emailParts = { user: "akremdridi613", domain: "gmail.com" };
 
 export const cvFile: Record<Locale, string> = {
-  en: "/cv/CV-Akrem-Dridi-EN.pdf",
+  en: "/cv/CV-Akrem-Dridi-FR.pdf", // only the French CV is published
   fr: "/cv/CV-Akrem-Dridi-FR.pdf",
 };
 
