@@ -41,8 +41,8 @@ const en = {
       "Top Rated on Upwork · 100% Job Success",
       "14 client projects · US & EU",
     ],
-    availability: "Open to full-time roles and freelance projects",
-    location: "Tunis, Tunisia (UTC+1) · Remote in the EU or relocation",
+    availability: "Seeking a work-study (alternance) position in data science · September 2027",
+    location: "Open to relocation anywhere in France",
     emailCta: "Email me",
     cvCta: "Download CV",
     photoAlt: "Portrait of Akrem Dridi",
@@ -86,7 +86,7 @@ const en = {
       },
       iot: {
         title: "IoT patient monitoring (bachelor's project)",
-        text: "Full-stack MERN application for real-time monitoring of bedridden patients, with IoT sensor data collection and automatic alerts on at-risk conditions. Built at SOSEREL, Tunis.",
+        text: "Full-stack application for real-time monitoring of bedridden patients, with IoT sensor data collection and automatic alerts on at-risk conditions. Built at SOSEREL, Tunis.",
       },
     } satisfies Record<MoreWorkKey, { title: string; text: string }>,
   },
@@ -128,15 +128,15 @@ const en = {
       },
       {
         role: "Data Scientist, master's thesis internship",
-        org: "ARSII · Monastir, Tunisia",
+        org: "ARSII · Sousse, Tunisia",
         period: "Jan 2026 – May 2026",
         text: "Bank-card fraud detection with heterogeneous graph neural networks and a near real-time scoring pipeline.",
       },
       {
-        role: "Software Engineering Intern, bachelor's project",
+        role: "Software Development Intern, bachelor's project",
         org: "SOSEREL · Tunis, Tunisia",
-        period: "Feb 2024 – May 2024",
-        text: "IoT-based monitoring system for bedridden patients with a MERN web application.",
+        period: "Jan 2024 – Jun 2024",
+        text: "Real-time monitoring web app for bedridden patients (React, Node.js/Express, MongoDB), ESP32 IoT sensors programmed in C++ and automatic alerts.",
       },
     ],
     educationTitle: "Education",
@@ -153,12 +153,12 @@ const en = {
       },
     ],
     languagesTitle: "Languages",
-    languages: "Arabic (native) · English (professional) · French (professional)",
+    languages: "French (C1) · English (C1)",
   },
   skills: {
     title: "Toolbox",
     groups: [
-      { name: "Languages & data", items: "Python, SQL, Pandas, NumPy, scikit-learn" },
+      { name: "Languages & data", items: "Python, SQL, C, C++, Pandas, NumPy, scikit-learn" },
       { name: "Machine learning", items: "PyTorch, PyTorch Geometric, XGBoost, LightGBM, Focal Loss, backtesting, PR-AUC / ROC-AUC / Brier / KS" },
       { name: "Applied AI", items: "LLM integration, tool calling, agents, RAG, hybrid search (BM25 + vector, RRF), embeddings, reranking, eval harnesses" },
       { name: "Data engineering", items: "ETL/ELT, real-time collection, AsyncIO, Playwright, Selenium, REST & GraphQL reverse engineering" },
@@ -171,9 +171,9 @@ const en = {
   about: {
     title: "About",
     paragraphs: [
-      "I'm a data scientist and Python developer based in Tunis. Since 2024 I've delivered 14 projects for clients in the US and Europe: search engines, prediction models, real-time pipelines and bots, taking each one from a vague problem to a system running in production.",
+      "I'm a data scientist and Python developer. Since 2024 I've delivered 14 projects for clients in the US and Europe: search engines, prediction models, real-time pipelines and bots, taking each one from a vague problem to a system running in production.",
       "What I care about most is being able to trust a model. For my master's thesis I built a graph neural network for card-fraud detection, and the most useful thing I did was catch a data leak that made validation look far better than reality (0.93 ROC-AUC vs 0.51 on test). I work the same way for clients: baselines, honest metrics, and fallbacks for when things fail.",
-      "I'm looking for a full-time data science or applied-AI role, remote in the EU or with relocation, and I keep taking on freelance projects.",
+      "I'm looking for a work-study (alternance) position in data science or applied AI starting in September 2027, and I keep taking on freelance projects.",
     ],
   },
   contact: {

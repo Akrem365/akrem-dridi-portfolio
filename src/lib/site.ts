@@ -20,15 +20,15 @@ export const person = {
 
 export const links = {
   github: "https://github.com/Akrem365",
-  linkedin: "https://www.linkedin.com/in/akrem-dridi-859b16244/",
+  linkedin: "https://www.linkedin.com/in/dridi-akrem",
 };
 
 // Split so the address never appears as plain text in the HTML (scraper protection).
-export const emailParts = { user: "dakrem11", domain: "gmail.com" };
+export const emailParts = { user: "akremdridi613", domain: "gmail.com" };
 
 export const cvFile: Record<Locale, string> = {
   en: "/cv/CV-Akrem-Dridi-EN.pdf",
   fr: "/cv/CV-Akrem-Dridi-FR.pdf",
 };
 
-export const lastUpdated = "2026-09-23";
+export const lastUpdated = "2026-12-03";

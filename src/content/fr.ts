@@ -26,8 +26,8 @@ const fr: Dictionary = {
       "Top Rated sur Upwork · 100 % Job Success",
       "14 projets clients · US & UE",
     ],
-    availability: "Disponible pour un CDI ou des missions freelance",
-    location: "Tunis, Tunisie (UTC+1) · Télétravail (UE) ou mobilité",
+    availability: "Recherche une alternance en data science · septembre 2027",
+    location: "Mobile partout en France",
     emailCta: "M’écrire",
     cvCta: "Télécharger le CV",
     photoAlt: "Portrait d’Akrem Dridi",
@@ -71,7 +71,7 @@ const fr: Dictionary = {
       },
       iot: {
         title: "Suivi IoT de patients (projet de licence)",
-        text: "Application web full-stack MERN de suivi temps réel de patients alités, avec collecte de données par capteurs IoT et alertes automatiques en cas de situation à risque. Réalisée chez SOSEREL, Tunis.",
+        text: "Application web full-stack de suivi temps réel de patients alités, avec collecte de données par capteurs IoT et alertes automatiques en cas de situation à risque. Réalisée chez SOSEREL, Tunis.",
       },
     },
   },
@@ -113,15 +113,15 @@ const fr: Dictionary = {
       },
       {
         role: "Data Scientist, stage de fin d’études (master)",
-        org: "ARSII · Monastir, Tunisie",
+        org: "ARSII · Sousse, Tunisie",
         period: "Janv. 2026 – mai 2026",
         text: "Détection de fraude bancaire par réseaux de neurones sur graphe hétérogène et pipeline de scoring quasi temps réel.",
       },
       {
-        role: "Stagiaire ingénieur logiciel, projet de fin d’études (licence)",
+        role: "Stage en développement logiciel, projet de fin d’études (licence)",
         org: "SOSEREL · Tunis, Tunisie",
-        period: "Févr. 2024 – mai 2024",
-        text: "Système IoT de surveillance de patients alités avec une application web MERN.",
+        period: "Janv. 2024 – juin 2024",
+        text: "Application web de suivi en temps réel de patients alités (React, Node.js/Express, MongoDB), capteurs IoT sur ESP32 programmés en C++ et alertes automatiques.",
       },
     ],
     educationTitle: "Formation",
@@ -138,12 +138,12 @@ const fr: Dictionary = {
       },
     ],
     languagesTitle: "Langues",
-    languages: "Arabe (langue maternelle) · Français (professionnel) · Anglais (professionnel)",
+    languages: "Français (C1) · Anglais (C1)",
   },
   skills: {
     title: "Boîte à outils",
     groups: [
-      { name: "Langages & data", items: "Python, SQL, Pandas, NumPy, scikit-learn" },
+      { name: "Langages & data", items: "Python, SQL, C, C++, Pandas, NumPy, scikit-learn" },
       { name: "Machine learning", items: "PyTorch, PyTorch Geometric, XGBoost, LightGBM, Focal Loss, backtesting, PR-AUC / ROC-AUC / Brier / KS" },
       { name: "IA appliquée", items: "Intégration de LLM, tool calling, agents, RAG, recherche hybride (BM25 + vectoriel, RRF), embeddings, reranking, harnais d’évaluation" },
       { name: "Data engineering", items: "ETL/ELT, collecte temps réel, AsyncIO, Playwright, Selenium, reverse engineering REST & GraphQL" },
@@ -156,9 +156,9 @@ const fr: Dictionary = {
   about: {
     title: "À propos",
     paragraphs: [
-      "Je suis data scientist et développeur Python, basé à Tunis. Depuis 2024, j’ai livré 14 projets pour des clients aux États-Unis et en Europe : moteurs de recherche, modèles de prédiction, pipelines temps réel et bots, en menant chacun d’un besoin encore flou jusqu’à un système en production.",
+      "Je suis data scientist et développeur Python. Depuis 2024, j’ai livré 14 projets pour des clients aux États-Unis et en Europe : moteurs de recherche, modèles de prédiction, pipelines temps réel et bots, en menant chacun d’un besoin encore flou jusqu’à un système en production.",
       "Ce qui compte le plus pour moi, c’est de pouvoir faire confiance à un modèle. Pour mon mémoire de master, j’ai construit un réseau de neurones sur graphe pour la détection de fraude, et le plus utile a été de repérer une fuite de données qui rendait la validation bien trop optimiste (ROC-AUC de 0,93 en validation contre 0,51 en test). Je travaille de la même façon pour mes clients : baselines, métriques honnêtes et solutions de repli quand quelque chose échoue.",
-      "Je recherche un poste en data science ou en IA appliquée, en télétravail depuis l’UE ou avec relocalisation, et je continue à accepter des missions freelance.",
+      "Je recherche une alternance en data science ou en IA appliquée à partir de septembre 2027, et je continue à accepter des missions freelance.",
     ],
   },
   contact: {
