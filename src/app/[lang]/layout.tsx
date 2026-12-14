@@ -48,9 +48,10 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
       url: `/${lang}`,
     },
     twitter: { card: "summary_large_image" },
-    // Search Console / Bing Webmaster Tools ownership tags, set as Vercel env vars (no code change needed).
+    // Search Console / Bing Webmaster Tools ownership tags (public by design). Keep them, or
+    // verification is lost. An env var overrides the Google code if ever needed.
     verification: {
-      google: process.env.GOOGLE_SITE_VERIFICATION,
+      google: process.env.GOOGLE_SITE_VERIFICATION ?? "99ufe83dxbvjWdpl89qkTKUYfMeQJ6EFrT5XayxBvWk",
       ...(process.env.BING_SITE_VERIFICATION && {
         other: { "msvalidate.01": process.env.BING_SITE_VERIFICATION },
       }),
