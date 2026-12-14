@@ -3,7 +3,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getDictionary } from "@/content";
 import { featuredMeta, featuredSlugs, isFeaturedSlug } from "@/content/projects";
-import { hasLocale, locales } from "@/lib/site";
+import { hasLocale, locales, person } from "@/lib/site";
+import { caseStudyJsonLd } from "@/lib/jsonld";
+import JsonLd from "@/components/JsonLd";
 import Flow from "@/components/Flow";
 import { EmailButton } from "@/components/EmailActions";
 import { ArrowLeftIcon, ArrowRightIcon, GitHubIcon } from "@/components/icons";
@@ -24,9 +26,19 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/work/[slug
     description: p.summary,
     alternates: {
       canonical: `/${lang}/work/${slug}`,
-      languages: { fr: `/fr/work/${slug}`, "x-default": `/fr/work/${slug}` },
+      languages: { en: `/en/work/${slug}`, fr: `/fr/work/${slug}`, "x-default": `/en/work/${slug}` },
     },
-    openGraph: { title: p.title, description: p.summary, url: `/${lang}/work/${slug}` },
+    // Setting openGraph here replaces the layout's whole object, so repeat the shared fields.
+    // The share image comes from ./opengraph-image.tsx.
+    openGraph: {
+      type: "article",
+      siteName: person.name,
+      locale: lang === "fr" ? "fr_FR" : "en_US",
+      alternateLocale: lang === "fr" ? "en_US" : "fr_FR",
+      title: p.title,
+      description: p.summary,
+      url: `/${lang}/work/${slug}`,
+    },
   };
 }
 
@@ -62,6 +74,7 @@ export default async function CaseStudyPage({ params }: PageProps<"/[lang]/work/
 
   return (
     <article className="mx-auto max-w-4xl px-4 pb-20 pt-10 sm:px-6 sm:pt-14">
+      <JsonLd data={caseStudyJsonLd(lang, dict, slug)} />
       <Link href={`/${lang}#work`} className="inline-flex items-center gap-1.5 text-sm text-muted hover:text-ink">
         <ArrowLeftIcon />
         {dict.caseStudy.back}

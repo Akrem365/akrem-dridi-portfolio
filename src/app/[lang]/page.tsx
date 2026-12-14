@@ -7,6 +7,8 @@ import { EmailButton, EmailCopy } from "@/components/EmailActions";
 import { ArrowRightIcon, DownloadIcon, GitHubIcon, LinkedInIcon } from "@/components/icons";
 import { Section, Tags, btnIcon, btnPrimary, btnSecondary } from "@/components/ui";
 import HeroPhoto from "@/components/HeroPhoto";
+import JsonLd from "@/components/JsonLd";
+import { homeJsonLd } from "@/lib/jsonld";
 
 export default async function Home({ params }: PageProps<"/[lang]">) {
   const { lang } = await params;
@@ -15,6 +17,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
 
   return (
     <>
+      <JsonLd data={homeJsonLd(lang, dict)} />
       {/* Hero */}
       <section className="mx-auto max-w-5xl px-4 pb-16 pt-12 sm:px-6 sm:pb-20 sm:pt-20">
         {/* One grid, two arrangements: avatar beside the name on mobile, portrait column on desktop. */}

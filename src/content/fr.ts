@@ -3,10 +3,11 @@ import type { Dictionary } from "./en";
 // French typography: non-breaking spaces ( ) before « : ; ! ? » and in « 100 % ».
 const fr: Dictionary = {
   meta: {
-    title: "Akrem Dridi | Data Scientist, IA appliquée & Data Engineering",
+    title: "Akrem Dridi – Développeur Python Backend, Data Scientist & Ingénieur IA",
+    jobTitle: "Développeur Python Backend, Data Scientist & Ingénieur IA",
     description:
-      "Data scientist et développeur Python : agents LLM, détection de fraude par graph ML et pipelines de données temps réel. Master Data Science (mention Très Bien), Top Rated sur Upwork, 14 projets pour des clients américains et européens.",
-    ogAlt: "Akrem Dridi, Data Scientist : IA appliquée, Machine Learning & Data Engineering",
+      "Développeur Python backend et data scientist basé en Tunisie : API FastAPI, pipelines de données, machine learning et agents LLM. Top Rated sur Upwork, 14 projets.",
+    ogAlt: "Akrem Dridi – Développeur Python Backend, Data Scientist & Ingénieur IA",
   },
   nav: {
     work: "Réalisations",
@@ -18,16 +19,16 @@ const fr: Dictionary = {
     languageLabel: "Langue",
   },
   hero: {
-    role: "Data Scientist · IA appliquée & Data Engineering",
+    role: "Développeur Python Backend · Data Scientist · IA appliquée",
     value:
-      "Je conçois en Python des agents LLM, des modèles de détection de fraude sur graphe et des pipelines de données temps réel, avec l’évaluation qui prouve qu’ils fonctionnent.",
+      "Je développe en Python des backends et des API (FastAPI, Flask), des pipelines de données temps réel, des modèles de machine learning et des agents LLM, avec l’évaluation qui prouve qu’ils fonctionnent.",
     proof: [
       "Master Data Science, mention Très Bien",
       "Top Rated sur Upwork · 100 % Job Success",
       "14 projets clients · US & UE",
     ],
-    availability: "Recherche une alternance en data science · septembre 2027",
-    location: "Mobile partout en France",
+    availability: "Recherche une alternance en data science · septembre 2027 · Disponible en freelance",
+    location: "Basé à Tunis, Tunisie · Missions freelance à distance · Mobile partout en France pour une alternance",
     emailCta: "M’écrire",
     cvCta: "Télécharger le CV",
     photoAlt: "Portrait d’Akrem Dridi",
@@ -97,7 +98,7 @@ const fr: Dictionary = {
         text: "Modèles supervisés, gradient boosting et réseaux de neurones sur graphe. Feature engineering sans fuite, gestion du déséquilibre de classes, backtesting et métriques choisies selon le coût réel d’une erreur.",
       },
       {
-        title: "Data engineering & APIs",
+        title: "Backend Python, API & data engineering",
         text: "Pipelines temps réel et batch, ingestion asynchrone, scraping et reverse engineering d’APIs, contrôle qualité des données, puis services FastAPI/Flask déployés avec Docker, CI/CD et AWS.",
       },
     ],
@@ -109,7 +110,7 @@ const fr: Dictionary = {
         role: "Développeur Python, IA appliquée & Data Engineering",
         org: "Freelance sur Upwork · Télétravail",
         period: "Oct. 2024 – aujourd’hui",
-        text: "Top Rated, 100 % Job Success, 14 projets pour des clients américains et européens. Conception et livraison de bout en bout, du cadrage à la production, en tant qu’interlocuteur technique direct du client.",
+        text: "Top Rated, 100 % Job Success, 14 projets pour des clients américains et européens, dont une mission de 16 mois pour une agence américaine. Conception et livraison de bout en bout, du cadrage à la production, en tant qu’interlocuteur technique direct du client.",
       },
       {
         role: "Data Scientist, stage de fin d’études (master)",

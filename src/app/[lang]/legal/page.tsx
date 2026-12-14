@@ -10,7 +10,10 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/legal">): 
   return {
     title: getDictionary(lang).legal.title,
     robots: { index: false },
-    alternates: { canonical: `/${lang}/legal` },
+    alternates: {
+      canonical: `/${lang}/legal`,
+      languages: { en: "/en/legal", fr: "/fr/legal", "x-default": "/en/legal" },
+    },
   };
 }
 

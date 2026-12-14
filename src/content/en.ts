@@ -18,10 +18,11 @@ export type CaseStudy = {
 
 const en = {
   meta: {
-    title: "Akrem Dridi | Data Scientist, Applied AI & Data Engineering",
+    title: "Akrem Dridi – Python Backend Developer, Data Scientist & AI Engineer",
+    jobTitle: "Python Backend Developer, Data Scientist & AI Engineer",
     description:
-      "Data scientist and Python developer building LLM agents, graph-ML fraud models and real-time data pipelines. MSc Data Science (highest honors), Top Rated on Upwork, 14 projects for US & EU clients.",
-    ogAlt: "Akrem Dridi, Data Scientist: Applied AI, Machine Learning & Data Engineering",
+      "Python backend developer and data scientist based in Tunisia: FastAPI APIs, data pipelines, machine learning and LLM agents. Top Rated on Upwork, 14 projects.",
+    ogAlt: "Akrem Dridi – Python Backend Developer, Data Scientist & AI Engineer",
   },
   nav: {
     work: "Work",
@@ -33,18 +34,18 @@ const en = {
     languageLabel: "Language",
   },
   hero: {
-    role: "Data Scientist · Applied AI & Data Engineering",
+    role: "Python Backend Developer · Data Scientist · Applied AI",
     value:
-      "I build LLM agents, graph-ML fraud models and real-time data pipelines in Python, and the evaluation that proves they work.",
+      "I build Python backends and APIs (FastAPI, Flask), real-time data pipelines, machine learning models and LLM agents, and the evaluation that proves they work.",
     proof: [
       "MSc Data Science, highest honors",
       "Top Rated on Upwork · 100% Job Success",
       "14 client projects · US & EU",
     ],
-    availability: "Seeking a work-study (alternance) position in data science · September 2027",
-    location: "Open to relocation anywhere in France",
+    availability: "Seeking a work-study (alternance) position in data science · September 2027 · Available for freelance",
+    location: "Based in Tunis, Tunisia · Remote freelance work · Open to relocation anywhere in France for a work-study",
     emailCta: "Email me",
-    cvCta: "Download CV",
+    cvCta: "Download CV (French)",
     photoAlt: "Portrait of Akrem Dridi",
   },
   work: {
@@ -112,7 +113,7 @@ const en = {
         text: "Supervised models, gradient boosting and graph neural networks. Leakage-safe feature engineering, class-imbalance handling, backtesting, and metrics chosen for what an error actually costs.",
       },
       {
-        title: "Data engineering & APIs",
+        title: "Python backend, APIs & data engineering",
         text: "Real-time and batch pipelines, async ingestion, scraping and API reverse engineering, data-quality checks, then FastAPI/Flask services deployed with Docker, CI/CD and AWS.",
       },
     ],
@@ -124,7 +125,7 @@ const en = {
         role: "Python Developer, Applied AI & Data Engineering",
         org: "Freelance on Upwork · Remote",
         period: "Oct 2024 – Present",
-        text: "Top Rated, 100% Job Success, 14 projects for US and EU clients. End-to-end design and delivery, from scoping to production, as the client's direct technical contact.",
+        text: "Top Rated, 100% Job Success, 14 projects for US and EU clients, including a 16-month engagement with a US agency. End-to-end design and delivery, from scoping to production, as the client's direct technical contact.",
       },
       {
         role: "Data Scientist, master's thesis internship",

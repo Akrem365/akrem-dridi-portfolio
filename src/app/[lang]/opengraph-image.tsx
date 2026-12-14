@@ -6,7 +6,7 @@ import { defaultLocale, hasLocale, locales } from "@/lib/site";
 
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
-export const alt = "Akrem Dridi, Data Scientist";
+export const alt = "Akrem Dridi – Python Backend Developer, Data Scientist & AI Engineer";
 
 export function generateStaticParams() {
   return locales.map((lang) => ({ lang }));
